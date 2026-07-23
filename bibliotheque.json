@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "titre": "Le prophète",
+        "auteur": "Khalil gibran",
+        "annee": 1923,
+        "categorie": "Philosopie",
+        "disponible": true
+    },
+
+        {
+            "id": 1,
+            "titre": "Le Petit Prince",
+            "auteur": "Antoine de Saint-Exupéry",
+            "annee": 1943,
+            "categorie": "Roman",
+            "disponible": true
+        },
+        {
+            "id": 2,
+            "titre": "1984",
+            "auteur": "George Orwell",
+            "annee": 1949,
+            "categorie": "Science-fiction",
+            "disponible": false
+        },
+        {
+            "id": 3,
+            "titre": "Dune",
+            "auteur": "Frank Herbert",
+            "annee": 1965,
+            "categorie": "Science-fiction",
+            "disponible": true
+        },
+        {
+            "id": 4,
+            "titre": "L'Étranger",
+            "auteur": "Albert Camus",
+            "annee": 1942,
+            "categorie": "Roman",
+            "disponible": true
+        },
+        {
+            "id": 5,
+            "titre": "L'Attaque des Titans - Tome 1",
+            "auteur": "Hajime Isayama",
+            "annee": 2009,
+            "categorie": "Manga",
+            "disponible": false
+        }
+    ]
